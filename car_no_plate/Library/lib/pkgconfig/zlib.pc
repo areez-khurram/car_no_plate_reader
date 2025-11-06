@@ -1,0 +1,13 @@
+prefix=D:/empbit/no plate reading/car_no_plate/Library
+exec_prefix=D:/empbit/no plate reading/car_no_plate/Library
+libdir=D:/empbit/no plate reading/car_no_plate/Library/lib
+sharedlibdir=D:/empbit/no plate reading/car_no_plate/Library/lib
+includedir=D:/empbit/no plate reading/car_no_plate/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.3.1
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}
